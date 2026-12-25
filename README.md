@@ -15,10 +15,10 @@
 برامج ويندوز بتشتغل على جهاز المحل بدون إنترنت.
 
 **أكسير — Axir** · إدارة صيدلية: كاشير، أدوية، تشغيلات بصلاحية وصرف بأقرب انتهاء، مشتريات، مرتجعات، وردية ودرج، وتقارير.<br>
-<a href="https://lo69t.github.io/axir/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/axir/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/axir/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/axir/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **إنفيكسا — Invexa** · إدارة مخزون وبيع: كاشير بالباركود، مخزون بيتحدّث مع كل حركة، مشتريات وموردين، مصروفات، وتقارير بصافي الربح.<br>
-<a href="https://lo69t.github.io/invexa/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/invexa/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/invexa/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/invexa/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 > ملفات أكسير وإنفيكسا هنا هي ملفات مواقعهم، مش البرنامج نفسه. البرنامج بيتسلّم على جهاز المحل مع دليل التشغيل.
 
@@ -29,13 +29,13 @@
 مواقع الشركة وأدلة التشغيل، كلها بالعربي وبتتقرا على الموبايل.
 
 **موقع 3M** · الشركة والبرنامجين في صفحة واحدة: المميزات، طريقة التشغيل، والتواصل.<br>
-<a href="https://lo69t.github.io/3m/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/3m/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/3m/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/3m/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **دليل أكسير** · دليل تشغيل أكسير نسخة ويب، من أول تشغيل لحد التقارير، خطوة بخطوة.<br>
-<a href="https://lo69t.github.io/axir-guide/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/axir-guide/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/axir-guide/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/axir-guide/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **دليل إنفيكسا** · دليل تشغيل إنفيكسا نسخة ويب، من أول تشغيل لحد أول فاتورة.<br>
-<a href="https://lo69t.github.io/invexa-guide/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/invexa-guide/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/invexa-guide/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/invexa-guide/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 ---
 
@@ -44,19 +44,19 @@
 مكتبات وأدوات بتوفر وقت اللي شغال، بدون أي مكتبات خارجية.
 
 **تفقيط — Tafqeet** · بيحوّل الرقم لكلام عربي («خمسة وعشرين جنيهًا»)، للفواتير والإيصالات. مع ديمو واختبارات.<br>
-<a href="https://lo69t.github.io/tafqeet/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/tafqeet/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/tafqeet/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/tafqeet/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **قرش — Piaster** · حساب الفلوس بالقرش الصحيح بدل الكسور العشرية، عشان المجموع ما يفرقش قرش.<br>
-<a href="https://lo69t.github.io/piaster/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/piaster/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/piaster/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/piaster/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **دفعات وصلاحية — Expiry FEFO** · منطق الدفعات والصرف بأول انتهاء أول خروج، مع اختبارات وديمو.<br>
-<a href="https://lo69t.github.io/expiry-fefo/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/expiry-fefo/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/expiry-fefo/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/expiry-fefo/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **قالب برنامج ويندوز — Offline App Kit** · بيحوّل برنامج ويب صغير لبرنامج ويندوز مثبّت يشتغل بدون إنترنت: سيرفر محلي، مشغّل، مثبّت، وتنشيط أوفلاين.<br>
-<a href="https://lo69t.github.io/offline-app-kit/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/offline-app-kit/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/offline-app-kit/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/offline-app-kit/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **قالب عربي RTL — Starter** · صفحة بداية عربية: خطوط النظام، نماذج، جداول، وأنماط طباعة، بدون اعتماديات.<br>
-<a href="https://lo69t.github.io/arabic-rtl-starter/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/arabic-rtl-starter/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/arabic-rtl-starter/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/arabic-rtl-starter/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 ---
 
@@ -65,13 +65,13 @@
 مواقع كاملة تقدر تجربها بنفسك من غير ما تسجّل عندي حاجة.
 
 **مطعم النخلة** · تسجيل ودخول، منيو بأقسام وأسعار، سلة، طلب برقم، وسجل طلبات لكل حساب.<br>
-<a href="https://lo69t.github.io/restaurant-demo/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/restaurant-demo/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/restaurant-demo/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/restaurant-demo/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **سوبر ماركت الحي** · نفس الفكرة لسوبر ماركت: بحث، أقسام، سلة، وطلب برقم وسجل طلبات.<br>
-<a href="https://lo69t.github.io/store-demo/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/store-demo/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/store-demo/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/store-demo/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 **عيادة النور** · حجز مواعيد: أطباء ومواعيد، حجز برقم، وصفحة «مواعيدي» بالإلغاء.<br>
-<a href="https://lo69t.github.io/clinic-demo/"><kbd>افتح الموقع</kbd></a>&nbsp; <a href="https://github.com/lo69t/clinic-demo/archive/refs/heads/main.zip"><kbd>الملفات</kbd></a>
+<a href="https://lo69t.github.io/clinic-demo/"><kbd><b>افتح الموقع</b></kbd></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/lo69t/clinic-demo/archive/refs/heads/main.zip"><kbd><b>الملفات</b></kbd></a>
 
 > النماذج دي بتشتغل من غير سيرفر، وبتخزن الحساب والطلبات في متصفح الزائر — مناسبة كتجربة، ومش بديل عن برنامج فيه داتا بيز.
 
